@@ -1,2 +1,5 @@
-# media-guide
-Media guide for juniors running a project
+# Media Guide for Juniors
+
+How to do media for a project: the hebahan poster and WhatsApp blast, the tentatif, muwajih and barang keperluan posters, what to post on the day and after, and a double check before every post.
+
+**Open the guide:** https://idiiz.github.io/media-guide/
