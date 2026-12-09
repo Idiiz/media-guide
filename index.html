@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0B7A88">
 <title>Media Guide for Juniors</title>
-<meta name="claude:search" content="A playful step-by-step media guide for students running a project: how to make the hebahan (promo) poster and its WhatsApp blast, the tentatif (schedule) poster, the muwajih (speaker) poster and a packing-list poster, plus what to post on the day and after. It has sample poster mock-ups, copyable WhatsApp templates and a tickable double-check list. Looks like a scrapbook: paper cards taped onto a teal gingham picnic mat, with cat stickers.">
+<meta name="claude:search" content="A playful step-by-step media guide for students running a project: how to make the hebahan (promo) poster and its WhatsApp blast, the tentatif (schedule) poster, the muwajih (speaker) poster and a packing-list poster, plus what to post on the day and after. It has sample poster mock-ups, copyable WhatsApp templates, a tickable double-check list and a printable PDF version. Looks like a scrapbook: paper cards taped onto a teal gingham picnic mat, with cat stickers.">
 <style>
 /* VOICE: a friendly senior talking to juniors, short and direct, Malay project words kept.
    IDEA: a scrapbook of paper cards taped onto a gingham picnic mat, like the batch's own posters.
@@ -92,10 +92,14 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 800; margin: 0; line-he
   @keyframes fanR { from { rotate: 0deg; translate: -90% 6px; } }
   @keyframes leap { from { translate: 60% 40px; rotate: 12deg; opacity: 0; } }
 }
-@media (max-width: 480px) { .logo-tab { width: 76px; height: 86px; } .logo-tab .logo-img { width: 52px; height: 66px; } .hero h1 { margin-top: 96px; } }
+.pdf-tab { position: absolute; right: 0; top: 18px; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 16px 0 14px; background: #fff; color: var(--teal-deep); border-radius: 22px 0 0 22px; box-shadow: 0 8px 18px -8px rgba(7, 87, 99, .45); font: 600 15px/1.1 var(--f-body); text-decoration: none; }
+.pdf-tab svg { width: 20px; height: 20px; flex: none; }
+.pdf-tab:hover span { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+@media (max-width: 480px) { .logo-tab { width: 76px; height: 86px; } .logo-tab .logo-img { width: 52px; height: 66px; } .hero h1 { margin-top: 96px; } .pdf-tab { font-size: 14px; padding: 0 14px 0 12px; } }
 </style>
 <header class="hero">
   <div class="logo-tab"><span class="logo-img" role="img" aria-label="IMAN, IKRAM Luar Negara"></span></div>
+  <a class="pdf-tab" href="guide.pdf" download="Media-Guide-for-Juniors.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg><span>Download PDF</span></a>
   <h1><span>Media</span><span>Guide</span></h1>
   <div class="for">for juniors running a project</div>
   <p class="note">from the first poster to the thank-you post</p>
@@ -223,7 +227,7 @@ h1, h2, h3 { font-family: var(--f-display); font-weight: 800; margin: 0; line-he
 </style>
 <section class="card" id="plan" style="--tilt:-.5deg; --tape: var(--pink)">
   <h2>The plan</h2>
-  <p class="lede">A rough order that works for most projects. Shift the timing to fit yours, and tap a stop to jump there.</p>
+  <p class="lede">A rough order that works for most projects. Shift the timing to fit yours<span class="screen-only">, and tap a stop to jump there</span>.</p>
   <ol class="route">
     <li><a href="#collect"><span class="r-dot alt"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 4.5h6v3H9zM9 12h6M9 16h4"/></svg></span><span><span class="r-title">Collect your info</span><span class="r-when">Before you design anything.</span></span></a></li>
     <li><a href="#hebahan"><span class="r-dot">1</span><span><span class="r-title">Hebahan</span><span class="r-when">When registration opens, around 2–3 weeks before.</span></span></a></li>
@@ -554,7 +558,7 @@ See you there!</pre>
 </style>
 <section class="card" id="double" style="--tilt:-.3deg; --tape: var(--pink)">
   <div class="step-head"><span class="step-no mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h2>Double check</h2></div>
-  <p class="lede step-intro">Before every post, go through these. Your ticks stay saved in this browser.</p>
+  <p class="lede step-intro">Before every post, go through these. <span class="screen-only">Your ticks stay saved in this browser.</span><span class="print-only">Tick them by hand.</span></p>
   <div class="groups" id="checklist">
     <div class="group"><b>The info</b>
       <ul class="checklist">
@@ -587,7 +591,7 @@ See you there!</pre>
     <span class="stk stk-football"></span>
     <div><b>Siap! Go post it.</b><p>Then send the WhatsApp blast.</p></div>
   </div>
-  <p style="margin:16px 0 0"><button class="btn ghost" type="button" id="reset">Clear ticks</button></p>
+  <p class="reset-row" style="margin:16px 0 0"><button class="btn ghost" type="button" id="reset">Clear ticks</button></p>
 </section>
 
 </main>
@@ -600,11 +604,50 @@ footer { text-align: center; padding: 56px 0 46px; }
 .foot-card b { font-family: var(--f-display); font-weight: 800; font-size: 17px; }
 </style>
 <footer>
-  <div class="foot-card"><span class="logo-img" aria-hidden="true"></span><p><b>Stuck? Ask your seniors.</b><br>We've done this before.</p></div>
+  <div class="foot-card"><span class="logo-img" aria-hidden="true"></span><p><b>Stuck? Ask your seniors.</b><br>We've done this before.<span class="print-only"><br>Online: idiiz.github.io/media-guide</span></p></div>
 </footer>
 
 </div>
 </div>
+
+<style>
+.print-only { display: none; }
+@media print {
+  @page { size: A4; }
+  html { scroll-behavior: auto; }
+  body { background: #fff !important; font-size: 15px; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .wrap { width: 100%; }
+  .card { rotate: 0deg !important; box-shadow: none; border: 1.5px solid #dcebeb; margin-top: 44px; }
+  #plan, #hebahan, #tentatif, #muwajih, #barang, #style, #double { break-before: page; }
+  #plan, #double { margin-top: 28px; }
+  #hebahan, #tentatif, #barang { margin-top: 90px; }
+  #muwajih, #style { margin-top: 136px; }
+  #harih { margin-top: 36px; }
+  .hero { padding-top: 40px; }
+  .card { padding: 26px 26px 24px; }
+  .route li + li { margin-top: 0; }
+  .notes { gap: 10px; margin-top: 16px; }
+  .split { grid-template-columns: 250px minmax(0, 1fr) !important; gap: 28px; }
+  .split[style] { margin-top: 18px !important; }
+  .bts { grid-template-columns: 270px minmax(0, 1fr) !important; gap: 24px; }
+  .phone { width: 262px; }
+  .tpls { margin-top: 20px; }
+  .card h3 { margin: 24px 0 10px; }
+  .scribble { margin-top: 12px; }
+  .duo[style] { margin-top: 16px !important; }
+  .notes { grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .r-dot { width: 44px; height: 44px; font-size: 22px; }
+  .route::before { left: 20px; top: 22px; bottom: 22px; }
+  .r-title { font-size: 19px; }
+  .bubble.img { display: none; }
+  .pdf-tab, .under-phone .btn, .tpl-top .btn, .progress-row, #done, .reset-row, .screen-only { display: none !important; }
+  .print-only { display: inline !important; }
+  .note-item, .legend li, .ticks li, .phone, .tpl, .dd, .sg, .group, .checklist li, .mini, .callout, .split, .recipe, .scribble, .route li { break-inside: avoid; }
+  h2, h3, .step-head, .lede { break-after: avoid; }
+  a { text-decoration: none; }
+}
+</style>
 
 <script>
 {
